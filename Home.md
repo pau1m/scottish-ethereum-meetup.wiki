@@ -1,4 +1,4 @@
-Welcome to the scottish-ethereum-meetup wiki!
+Welcome to the Scottish Ethereum Meetup wiki!
 
 
 Defi Workshop

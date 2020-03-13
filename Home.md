@@ -10,10 +10,10 @@ Defi Workshop
 
 Examples:
 
-Pool together.
-RTrees.
-UniSwap.
-Synthetix.
+* Pool together.
+* RTrees.
+* UniSwap.
+* Synthetix.
 
 7:10 — Refreshments (spend your dai).
 7:30 — Presentation: Dao, Dai and Defi.
